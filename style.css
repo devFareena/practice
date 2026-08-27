@@ -1,0 +1,56 @@
+body{
+  background-color: rgb(176, 159, 159);
+}
+#t1{
+    font-size: 60px;
+}
+#t2{
+    font-size: 60px;
+}
+#t3{
+    font-size: 60px;
+}
+header{
+    text-align: center;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+}
+footer{
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+.sidebar{
+    /* background-color: darkgrey; */
+    width: 100px;
+}
+.sidebar ul{
+    list-style: none;
+}
+.main h2{
+    text-align: center;
+}
+.box1{
+    position: static;
+}
+.box2{
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+.box3{
+    position: absolute;  
+}
+.img{
+    float: left;
+    margin-right: 150px;
+}
+.three{
+    clear: both;
+    text-align: center;
+}

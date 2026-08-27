@@ -1,0 +1,63 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+.container {
+    width: 100%;
+}
+
+.left {
+    width: 70%;
+    float: left;
+    background: lightgray;
+    padding: 20px;
+}
+
+.right {
+    width: 30%;
+    float: left;
+    background: lightblue;
+    padding: 20px;
+}
+.container::after {
+    content: ""; 
+    display: block;
+    clear: both; 
+}
+.Cont{
+    width: 100%;
+}
+
+.col {
+    width: 33.3%;
+    float: left;
+    background: lightgray;
+    padding: 15px;
+    border: 1px solid white;
+}
+.Cont::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.a{
+       width: 150px;
+    height: 150px;
+    background: lightgray;
+    position: absolute;
+    top: 300px;
+    left: 100px;
+    z-index: 1;
+}
+.b{
+        width: 150px;
+    height: 150px;
+    background: lightblue;
+    position: absolute;
+    top: 330px;
+    left: 130px;
+    z-index: 10;
+}
+

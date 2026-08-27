@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(220, 220, 218);
+}
+.fixed{
+   width: 960px;
+   background: rgb(126, 119, 119);
+   padding: 20px;
+   margin-bottom: 20px;
+
+}
+.liquid{
+   width: 90%;
+   background: lightblue;
+   padding: 20px;
+}
